@@ -12,6 +12,5 @@ windows, linux (i use fedora btw), vscode, netbeans, intellij
 
 $ contact --all
 email:      anne.amaya2005@gmail.com
-facebook:   Anne Gwyn Amaya
 discord:    aaliveded
 ```
