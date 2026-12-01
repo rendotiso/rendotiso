@@ -2,7 +2,7 @@
 ```console
 $ whoami
 Anne Gwyn Amaya
-BSIT @Cebu Institute of Technolgy University
+BSIT @ Cebu Institute of Technolgy University
 
 $ cat skills.txt
 c, cpp, java, html, css, javascript, react, springboot, python
