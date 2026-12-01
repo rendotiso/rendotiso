@@ -1,4 +1,4 @@
-#### [![Typing SVG](https://readme-typing-svg.demolab.com?font=DotGothic16&size=16&duration=1800&pause=1000&color=0fbf3e&multiline=true&width=435&lines=rendotiso%40Rendotiso%3A~S+git+status;On+branch+main;nothing+to+commit%2C+working+tree+clean)](https://git.io/typing-svg)
+#### [![Typing SVG](https://readme-typing-svg.demolab.com?font=DotGothic16&size=16&duration=1800&pause=1000&color=0fbf3e&multiline=true&width=435&lines=renmaya@Renmaya%3A~Documents/rendotisoS+git+status;On+branch+main;nothing+to+commit%2C+working+tree+clean)](https://git.io/typing-svg)
 ```console
 $ whoami
 Anne Gwyn Amaya
