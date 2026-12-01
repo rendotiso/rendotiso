@@ -1,16 +1,17 @@
-## Hi there 👋
+#### [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1050&color=60A3DB&width=435&lines=renmaya%40Renmaya~%24+git+status)](https://git.io/typing-svg)
+```console
+$ whoami
+Anne Gwyn Amaya
+BSIT @Cebu Institute of Technolgy University
 
-<!--
-**rendotiso/rendotiso** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$ cat skills.txt
+c, cpp, java, html, css, javascript, react, springboot, python
 
-Here are some ideas to get you started:
+$ cat os-and-tools.txt
+windows, linux (i use fedora btw), vscode, netbeans, intellij
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+$ contact --all
+email:      anne.amaya2005@gmail.com
+facebook:   Anne Gwyn Amaya
+discord:    aaliveded
+```
