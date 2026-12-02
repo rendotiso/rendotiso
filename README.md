@@ -11,5 +11,5 @@ windows, linux (i use fedora btw), vscode, netbeans, intellij
 
 $ cat contacts.txt
 email:      anne.amaya2005@gmail.com
-discord:    aaliveded
+linkedin:   Anne Gwyn Amaya
 ```
