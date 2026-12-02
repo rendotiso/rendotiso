@@ -19,9 +19,12 @@ linkedin:   Anne Gwyn Amaya
 -----
 
 ### Projects
+> Listed Projects are tentative to change and or were in active development. 
+> All are solo-developed and takes time. 
+> Not all listed projects are deployed.
 
 | Planning  | Developing |  Finished  | Scrapped |
 |-------|-----|-------| -------| 
-| Philfumery |   |  | |
+| [Philfumery](https://github.com/rendotiso/Philfumery) |   |  | |
 |  Portfolio |   |    | |
 | RSSo3 | | |
