@@ -3,13 +3,24 @@
 $ whoami
 Anne Gwyn Amaya
 
-$ cat skills.txt
-c, cpp, java, html, css, javascript, react, springboot, python, git
+$ cat languages-and-scripts.txt
+c, cpp, java, python, javascript, html, css, 
+
+$ cat framework.txt
+react jsx, springboot, django
 
 $ cat os-and-tools.txt
-windows, linux (i use fedora btw), vscode, netbeans, intellij
+windows, linux, vscode, netbeans, intellij, supabase, git, vite
 
 $ cat contacts.txt
 email:      anne.amaya2005@gmail.com
 linkedin:   Anne Gwyn Amaya
 ```
+-----
+
+### Current Projects
+
+| Planned  | Developing |  Finished  | Scrapped |
+|-------|-----|-------| -------| 
+| Philfumery |   |  | |
+|  Portfolio |   |    | |
