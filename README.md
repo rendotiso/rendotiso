@@ -20,7 +20,7 @@ linkedin:   Anne Gwyn Amaya
 
 ### Current Projects
 
-| Planned  | Developing |  Finished  | Scrapped |
+| Planning  | Developing |  Finished  | Scrapped |
 |-------|-----|-------| -------| 
 | Philfumery |   |  | |
 |  Portfolio |   |    | |
