@@ -4,7 +4,7 @@ $ whoami
 Anne Gwyn Amaya
 
 $ cat languages-and-scripts.txt
-c, cpp, java, python, javascript, html, css, 
+c, cpp, java, python, javascript, html, css
 
 $ cat framework.txt
 react jsx, springboot, django
