@@ -18,7 +18,7 @@ linkedin:   Anne Gwyn Amaya
 ```
 -----
 
-### Current Projects
+### Projects
 
 | Planning  | Developing |  Finished  | Scrapped |
 |-------|-----|-------| -------| 
