@@ -6,7 +6,7 @@ Anne Gwyn Amaya
 $ cat languages-and-scripts.txt
 c, cpp, java, python, javascript, html, css
 
-$ cat frameworks.txt
+$ cat frameworks-and-libraries.txt
 react js, springboot, django
 
 $ cat os-and-tools.txt
