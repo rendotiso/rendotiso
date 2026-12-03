@@ -7,7 +7,7 @@ $ cat languages-and-scripts.txt
 c, cpp, java, python, javascript, html, css
 
 $ cat framework.txt
-react jsx, springboot, django
+react js, springboot, django
 
 $ cat os-and-tools.txt
 windows, linux, vscode, netbeans, intellij, supabase, git, vite
